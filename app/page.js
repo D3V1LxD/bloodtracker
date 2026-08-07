@@ -74,7 +74,7 @@ export default function BloodDonationTracker() {
     bloodType: "B+",
     donorId: "BD-MK024", 
     age: calculateAge("2001-04-07"),
-    weight: "62kg",
+    weight: "64 kg",
     height: "5'7''",
     bmi: calculateBMI("62kg", "5'7''")
   });
