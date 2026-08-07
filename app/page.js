@@ -80,6 +80,14 @@ export default function BloodDonationTracker() {
   });
 
   const [donations, setDonations] = useState([
+    {
+      id: 2,
+      date: "2026-08-07",
+      location: "Alok Hospital Ltd, Mirpur",
+      volume: 450,
+      type: "Whole Blood",
+      notes: ""
+    },
     { 
       id: 1, 
       date: "2025-11-29", 
