@@ -1,12 +1,10 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  output: 'export',  // <=== Enables static exports
+  output: "export",
   images: {
-    unoptimized: true, // <=== Required for static export if you use Next/Image
+    unoptimized: true,
   },
-  // If you are deploying to https://<username>.github.io/my-blood-tracker/
-  // you need to uncomment the line below:
-  // basePath: '/my-blood-tracker',
+  reactStrictMode: true,
 };
 
 export default nextConfig;

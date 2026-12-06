@@ -1,0 +1,55 @@
+{
+  "_instructions": "Age (years and months), BMI, and the next blood donation date are calculated automatically from dateOfBirth, heightCm, weightKg, and the most recent entry in donations.",
+  "donor": {
+    "fullName": "Alex Morgan",
+    "bloodGroup": "B+",
+    "rhFactor": "Positive",
+    "canDonateTo": ["B+", "AB+"],
+    "canReceiveFrom": ["B+", "B-", "O+", "O-"],
+    "dateOfBirth": "1994-06-15",
+    "heightCm": 175,
+    "weightKg": 70,
+    "city": "Example City",
+    "country": "Example Country",
+    "availabilityNote": "This sample profile uses placeholder information and is not a real donor listing."
+  },
+  "eligibility": {
+    "intervalDays": 120,
+    "nextDonationDateOverride": "",
+    "healthScreeningNote": "This demo uses an example recovery interval; consult a qualified health professional for donation eligibility."
+  },
+  "contact": {
+    "phoneDisplay": "+1 202-555-0100",
+    "phoneHref": "+12025550100",
+    "whatsappNumber": "12025550100",
+    "email": "donor@example.com",
+    "website": "https://example.com",
+    "emergencyHours": "Example availability only"
+  },
+  "donations": [
+    {
+      "id": "don-03",
+      "date": "2026-10-01",
+      "center": "Example Blood Center",
+      "city": "Example City",
+      "component": "Whole blood",
+      "volumeMl": 450
+    },
+    {
+      "id": "don-02",
+      "date": "2026-03-20",
+      "center": "Example Blood Center",
+      "city": "Example City",
+      "component": "Whole blood",
+      "volumeMl": 450
+    },
+    {
+      "id": "don-01",
+      "date": "2025-11-15",
+      "center": "Example Blood Center",
+      "city": "Example City",
+      "component": "Whole blood",
+      "volumeMl": 450
+    }
+  ]
+}
